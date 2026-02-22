@@ -1,25 +1,15 @@
  import React from 'react'
-import { Route, Routes } from 'react-router-dom'
-import Login from './features/auth/pages/Login'
-import Register from './features/auth/pages/Register'
-     
+import AppRoutes from './AppRoutes'
+import { AuthProvider } from './feature/auth/auth.context.jsx'
  
  const App = () => {
    return (
-
-
-
-
-
-
-
      <div>
+     <h1>this is home pages</h1>
+   <AuthProvider>
+     <AppRoutes/>
 
-    <Routes>
-      <Route path='/register' element={<Register/>} />
-      <Route path='/login' element={<Login/>} />
-    </Routes>
-
+   </AuthProvider>
 
 
      </div>
